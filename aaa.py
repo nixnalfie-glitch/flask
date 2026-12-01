@@ -1,0 +1,5 @@
+print("Hello")
+print("Nikhilesh S")
+print("Trivandrum")
+print("Maths")
+print("Its fun to find answers")
